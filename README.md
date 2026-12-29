@@ -140,7 +140,7 @@ The following checks should be completed and recorded for each grouped query:
 3. Check for unexpected NULL values in the displayed group fields.
 4. Confirm that groups with fewer than 20 orders are excluded.
 5. Manually recalculate one group's cancellation rate.
-**Additional reconciliation:** The 12 displayed groups contain 1,538 orders. Four excluded Unregistered groups contain 54 orders. Together, they reconcile to 1,587 clean orders.
+Additional reconciliation: The 12 displayed groups contain 1,533 orders. The 54 Unregistered orders are excluded from these groups. Together, they reconcile to 1,587 clean orders.
 
 ### Query 05 – Store Versus Company
 1. Confirm that 7 store groups are returned.
