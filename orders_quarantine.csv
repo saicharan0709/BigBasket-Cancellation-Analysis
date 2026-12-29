@@ -1,0 +1,14 @@
+order_id,customer_id,store_code,city,order_date,order_value,status,delivery_date,rating,quarantine_reason
+21592,1229,043,Hyderabad,08/09/2026,-980,cancelled,,,Negative order value
+21599,1243,061,Vizag,2026-11-26,,delivered,2026-11-26,4,Blank order value
+21589,1282,043,Hyderabad,2026-11-24,-420,delivered,2026-11-26,4,Negative order value
+21600,1085,042,Hyderabad,01/09/2026,,DELIVERED,03/09/2026,5,Blank order value
+21598,1045,042,Hyderabad,2026-08-16,,DELIVERED,2026-08-18,3,Blank order value
+21588,1320,041,HYDERABAD,01/08/2026,-1150,delivered,03/08/2026,3,Negative order value
+21591,1358,061,Visakhapatnam,2026-11-05,-760,delivered,2026-11-05,4,Negative order value
+21596,1236,041,Hyderabad,2026-11-06,,delivered,2026-11-06,3,Blank order value
+21593,1055,062,Visakhapatnam,2026-11-15,9900000,Canceled,,,"Order value above ₹100,000"
+21590,1257,042,Hyderabad,2026-08-02,-2300,delivered,2026-08-02,3,Negative order value
+21595,1218,051,Vijayawada,2026-11-25,,cancelled,,,Blank order value
+21597,1285,062,Visakhapatnam,2026-08-02,,cancelled,,,Blank order value
+21594,1279,041,hyderabad,05/09/2026,9900000,DELIVERED,05/09/2026,,"Order value above ₹100,000"

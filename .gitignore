@@ -1,0 +1,13 @@
+# Database files
+*.db
+
+# Backup files
+*_backup*
+
+# Generated test files
+test_questions.csv
+transcript_v0.md
+
+# Python cache
+__pycache__/
+*.pyc

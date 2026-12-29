@@ -1,0 +1,85 @@
+
+{
+  "project": "BigBasket Order Cancellation Analysis",
+  "periods": {
+    "period_1": {
+      "start_date": "2026-08-01",
+      "end_date": "2026-09-30",
+      "total_orders": 700,
+      "cancelled_orders": 41,
+      "cancellation_rate": 5.9,
+      "cancelled_order_value": 34250
+    },
+    "period_2": {
+      "start_date": "2026-10-01",
+      "end_date": "2026-11-30",
+      "total_orders": 887,
+      "cancelled_orders": 113,
+      "cancellation_rate": 12.7,
+      "cancelled_order_value": 92156
+    }
+  },
+  "cancellation_rate_change_percentage_points": 6.8,
+  "period_2_company_cancellation_rate": 12.7,
+  "highest_cancellation_store_period_2": {
+    "store_code": "051",
+    "city": "Vijayawada",
+    "total_orders": 125,
+    "cancelled_orders": 31,
+    "cancellation_rate": 24.8
+  },
+  "dark_store_website_signup_period_2": {
+    "total_orders": 168,
+    "cancelled_orders": 74,
+    "cancellation_rate": 44.0,
+    "cancelled_order_value": 61707
+  },
+  "customer_signup_channels": {
+    "app": 786,
+    "website": 503,
+    "referral": 244,
+    "unregistered": 54
+  },
+  "registered_customers_never_ordered": 47,
+  "average_delivered_spending_per_customer": 3149.15,
+  "highest_spending_customer": {
+    "customer_name": "Vikram Raj",
+    "customer_id": 1377,
+    "delivered_orders": 9,
+    "delivered_spending": 10415
+  },
+  "data_cleaning": {
+    "raw_orders": 1621,
+    "duplicate_records_removed": 21,
+    "quarantined_orders": 13,
+    "quarantine_breakdown": {
+      "blank_order_values": 6,
+      "values_above_100000": 2,
+      "negative_order_values": 5
+    },
+    "clean_orders": 1587
+  },
+  "store_analysis": {
+    "displayed_store_groups": 7,
+    "displayed_store_orders": 1581,
+    "excluded_store": {
+      "store_code": "071",
+      "city": "Guntur",
+      "orders": 6
+    }
+  },
+  "additional_facts": {
+    "dark_store_website_cancelled_orders_period_2": 74,
+    "dark_store_website_cancelled_value_period_2": 61707,
+    "period_1_average_website_orders_per_reliable_dark_store": 35.75,
+    "period_2_average_website_orders_per_reliable_dark_store": 40.5,
+    "period_1_mean_delivered_rating": 3.72,
+    "period_2_mean_delivered_rating": 3.77,
+    "cancelled_orders_with_delivery_date": 0
+  },
+  "limitations": [
+    "Cancellation reasons are not available",
+    "Promised delivery dates are not available",
+    "Order-level sales channel is not available"
+  ]
+}
