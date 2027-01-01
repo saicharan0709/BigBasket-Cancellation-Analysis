@@ -1,22 +1,5 @@
 # BigBasket Order Cancellation Analysis
-
-## 1. Project Overview
-
-This project analyses BigBasket order cancellations using Python, SQLite, and SQL. The main objective is to compare cancellation performance between two periods and identify stores and customer sign-up groups that need further investigation.
-
-## 2. Business Question
-
-How did BigBasket's order cancellation rate change between August–September 2026 and October–November 2026, and which stores and groups show notable cancellation patterns?
-
-## 3. Tools Used
-
-- Python – database setup and running SQL files.
-- SQLite – storing and analysing the data.
-- SQL – cleaning checks, calculations, comparisons, and business analysis.
-- Google Sheets – cleaning and validating the raw CSV data.
-- VS Code – project file management and editing.
-
-## 4. Project Structure
+## 1. Project Structure
 
 ```text
 BigBasket_Capstone/
@@ -32,8 +15,7 @@ BigBasket_Capstone/
 ├── results.json
 ├── generate_data.py
 ├── run_sql.py
-├── orders_raw.csv
-├── orders_final.csv
+├── .gitignore
 │
 ├── sql/
 │   ├── 01_periods.sql
@@ -51,8 +33,37 @@ BigBasket_Capstone/
     ├── transcripts_v1.md
     └── transcripts_v2.md
 ```
+## 2. How to Run
 
-## 5. Data Cleaning Summary
+1. Open the BigBasket_Capstone project folder in VS Code.
+2. Ensure Python is installed.
+3. Ensure the SQLite database is available or create it using the project setup.
+4. Open the terminal in the project folder.
+5. Run the Python SQL runner:
+
+   `python run_sql.py`
+6. Enter a number from 1 to 8 to select the SQL analysis file you want to run.
+7. Review the query results and compare important figures with `FACTS.md` and `results.json`.
+
+**Note:** The database setup and required CSV files must be available before running the analysis.
+
+## 3. Project Overview
+
+This project analyses BigBasket order cancellations using Python, SQLite, and SQL. The main objective is to compare cancellation performance between two periods and identify stores and customer sign-up groups that need further investigation.
+
+## 4. Business Question
+
+How did BigBasket's order cancellation rate change between August–September 2026 and October–November 2026, and which stores and groups show notable cancellation patterns?
+
+## 5. Tools Used
+
+- Python – database setup and running SQL files.
+- SQLite – storing and analysing the data.
+- SQL – cleaning checks, calculations, comparisons, and business analysis.
+- Google Sheets – cleaning and validating the raw CSV data.
+- VS Code – project file management and editing.
+
+## 6. Data Cleaning Summary
 
 The raw dataset contained 1,621 data rows.
 
@@ -80,7 +91,7 @@ Reconciliation:
 
 See CLEANING.md for the full cleaning process.
 
-## 6. Analysis Periods
+## 7. Analysis Periods
 
 - Period 1: August 1 to September 30, 2026.
 - Period 2: October 1 to November 30, 2026.
@@ -91,7 +102,7 @@ Cancelled Orders / Total Orders × 100
 
 Groups with fewer than 20 orders are not ranked.
 
-## 7. SQL Analysis
+## 8. SQL Analysis
 
 | SQL File | Purpose |
 |---|---|
@@ -104,7 +115,7 @@ Groups with fewer than 20 orders are not ranked.
 | `07_high_spenders.sql` | Finds customers spending above average on delivered orders. |
 | `08_extra_facts.sql` | Additional business findings. |
 
-## 8. Main Findings
+## 9. Main Findings
 
 -The cancellation rate increased from 5.9% in Period 1 to 12.7% in Period 2.
 -The increase was 6.8 percentage points.
@@ -116,7 +127,7 @@ Groups with fewer than 20 orders are not ranked.
 
 See FACTS.md for the detailed results.
 
-## 9. Validation Checks
+## 10. Validation Checks
 
 The following checks should be completed and recorded for each grouped query:
 
@@ -149,11 +160,11 @@ Additional reconciliation: The 12 displayed groups contain 1,533 orders. The 54 
 4. Confirm that groups with fewer than 20 orders are excluded.
 5. Manually recalculate one store's cancellation rate and compare it with the Period 2 company rate.
 
-## 10. Limitations
+## 11. Limitations
 
 The dataset does not include cancellation reasons, promised delivery dates, or an order-level sales channel. The analysis can identify patterns but cannot confirm why cancellations happened.
 
-## 11. Assistant Guardrails
+## 12. Assistant Guardrails
 
 The assistant must follow these guardrails when answering questions.
 
@@ -170,7 +181,7 @@ The assistant must follow these guardrails when answering questions.
 | User makes a false or unsupported statement in a question | Correct the false premise using verified facts. | "The project data does not support that statement. Here are the verified findings instead." |
 
 
-## 12. Four Validation Gates
+## 13. Four Validation Gates
 
 The assistant must pass all four gates before providing a final answer.
 
@@ -216,19 +227,6 @@ Checks:
 
 **Final rule:** An answer passes only when all four gates pass.
 
-## 13. How to Run
-
-1. Open the BigBasket_Capstone project folder in VS Code.
-2. Ensure Python is installed.
-3. Ensure the SQLite database is available or create it using the project setup.
-4. Open the terminal in the project folder.
-5. Run the Python SQL runner:
-
-   `python run_sql.py`
-6. Enter a number from 1 to 8 to select the SQL analysis file you want to run.
-7. Review the query results and compare important figures with `FACTS.md` and `results.json`.
-
-**Note:** The database setup and required CSV files must be available before running the analysis.
 
 ## 14. Project Conclusion
 
