@@ -11,3 +11,4 @@ transcript_v0.md
 # Python cache
 __pycache__/
 *.pyc
+*.csv
